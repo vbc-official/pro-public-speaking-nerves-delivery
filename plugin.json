@@ -1,0 +1,17 @@
+{
+  "name": "pro-public-speaking-nerves-delivery",
+  "displayName": "Structuring Engaging Talks, Rehearsals, and Q&A Handling (Cấu trúc bài nói lôi cuốn, luyện tập kiểm soát tâm lý và xử lý Q&A)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/pro-public-speaking-nerves-delivery",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Structuring Engaging Talks, Rehearsals, and Q&A Handling | Cấu trúc bài nói lôi cuốn, luyện tập kiểm soát tâm lý và xử lý Q&A - Hỗ trợ diễn giả xây dựng cấu trúc bài nói hấp dẫn",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply pro-public-speaking-nerves-delivery (Cấu trúc bài nói lôi cuốn, luyện tập kiểm soát tâm lý và xử lý Q&A) to my current task",
+    "Validate inputs and checklist for pro-public-speaking-nerves-delivery"
+  ]
+}
